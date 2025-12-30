@@ -1,0 +1,8 @@
+flask
+gunicorn
+app 
+numpy
+matplotlib
+gspread
+oauth2client
+
